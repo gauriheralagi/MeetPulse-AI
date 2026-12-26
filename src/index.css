@@ -1,0 +1,144 @@
+/* MeetPulse app-wide dark appearance */
+:root[data-meetpulse-theme="dark"] {
+  color-scheme: dark;
+  --mp-page: #151622;
+  --mp-surface: #202130;
+  --mp-raised: #27283a;
+  --mp-input: #191a28;
+  --mp-text: #f1f1fa;
+  --mp-muted: #b0b2c4;
+  --mp-border: #383a4e;
+}
+
+:root[data-meetpulse-theme="dark"] body,
+:root[data-meetpulse-theme="dark"] .dashboard-layout,
+:root[data-meetpulse-theme="dark"] .dashboard-content,
+:root[data-meetpulse-theme="dark"] .dashboard-page,
+:root[data-meetpulse-theme="dark"] .meetings-page,
+:root[data-meetpulse-theme="dark"] .meeting-details-page,
+:root[data-meetpulse-theme="dark"] .transcript-history-page,
+:root[data-meetpulse-theme="dark"] .analytics-page,
+:root[data-meetpulse-theme="dark"] .questions-page,
+:root[data-meetpulse-theme="dark"] .profile-page,
+:root[data-meetpulse-theme="dark"] .decisions-page,
+:root[data-meetpulse-theme="dark"] .action-page,
+:root[data-meetpulse-theme="dark"] .notifications-page,
+:root[data-meetpulse-theme="dark"] .settings-page {
+  color: var(--mp-text) !important;
+  background: var(--mp-page) !important;
+}
+
+/* Sidebar */
+:root[data-meetpulse-theme="dark"] .sidebar {
+  color: var(--mp-text) !important;
+  background: var(--mp-surface) !important;
+  border-color: var(--mp-border) !important;
+}
+
+:root[data-meetpulse-theme="dark"] .sidebar-brand-name,
+:root[data-meetpulse-theme="dark"] .sidebar-link,
+:root[data-meetpulse-theme="dark"] .user-details strong {
+  color: var(--mp-text) !important;
+}
+
+:root[data-meetpulse-theme="dark"] .sidebar-link-active {
+  color: var(--mp-accent, #8176ff) !important;
+  background: color-mix(in srgb, var(--mp-accent, #8176ff) 18%, var(--mp-surface)) !important;
+}
+
+/* Cards, panels, filters, and search areas throughout the app */
+:root[data-meetpulse-theme="dark"] .dashboard-layout
+  :is(
+    [class*="card"],
+    [class*="panel"],
+    [class*="filters"],
+    [class*="controls"],
+    [class*="search"],
+    [class*="modal"],
+    [class*="list-header"]
+  ) {
+  color: var(--mp-text);
+  background-color: var(--mp-surface) !important;
+  border-color: var(--mp-border) !important;
+}
+
+/* Transcript cards and filter controls */
+:root[data-meetpulse-theme="dark"] .transcript-filters,
+:root[data-meetpulse-theme="dark"] .history-search,
+:root[data-meetpulse-theme="dark"] .history-meeting-card,
+:root[data-meetpulse-theme="dark"] .filter-field > div,
+:root[data-meetpulse-theme="dark"] .select-wrapper {
+  color: var(--mp-text) !important;
+  background-color: var(--mp-surface) !important;
+  border-color: var(--mp-border) !important;
+}
+
+:root[data-meetpulse-theme="dark"] .filter-field input,
+:root[data-meetpulse-theme="dark"] .filter-field select,
+:root[data-meetpulse-theme="dark"] .history-search input,
+:root[data-meetpulse-theme="dark"] .dashboard-layout input,
+:root[data-meetpulse-theme="dark"] .dashboard-layout select,
+:root[data-meetpulse-theme="dark"] .dashboard-layout textarea {
+  color: var(--mp-text) !important;
+  background-color: var(--mp-input) !important;
+  border-color: var(--mp-border) !important;
+}
+
+:root[data-meetpulse-theme="dark"] .dashboard-layout input::placeholder,
+:root[data-meetpulse-theme="dark"] .dashboard-layout textarea::placeholder {
+  color: var(--mp-muted) !important;
+}
+
+/* Text and titles—including meeting/project names */
+:root[data-meetpulse-theme="dark"] .dashboard-layout h1,
+:root[data-meetpulse-theme="dark"] .dashboard-layout h2,
+:root[data-meetpulse-theme="dark"] .dashboard-layout h3,
+:root[data-meetpulse-theme="dark"] .dashboard-layout h4,
+:root[data-meetpulse-theme="dark"] .dashboard-layout label,
+:root[data-meetpulse-theme="dark"] .history-card-main h2,
+:root[data-meetpulse-theme="dark"] .recent-meeting-info strong,
+:root[data-meetpulse-theme="dark"] .details-topbar h1,
+:root[data-meetpulse-theme="dark"] .meeting-name,
+:root[data-meetpulse-theme="dark"] .meeting-title,
+:root[data-meetpulse-theme="dark"] .meeting-card-title {
+  color: var(--mp-text) !important;
+}
+
+:root[data-meetpulse-theme="dark"] .dashboard-layout p,
+:root[data-meetpulse-theme="dark"] .dashboard-layout small,
+:root[data-meetpulse-theme="dark"] .history-meta,
+:root[data-meetpulse-theme="dark"] .history-summary,
+:root[data-meetpulse-theme="dark"] .filter-field label,
+:root[data-meetpulse-theme="dark"] .settings-control-copy span {
+  color: var(--mp-muted) !important;
+}
+
+/* Keep status labels legible */
+:root[data-meetpulse-theme="dark"] .complete-badge,
+:root[data-meetpulse-theme="dark"] .completed-status,
+:root[data-meetpulse-theme="dark"] .status-badge {
+  color: #72deb0 !important;
+  background-color: #18372f !important;
+}
+
+/* Apply the chosen accent to common selected states and primary buttons */
+:root[data-meetpulse-accent="purple"] {
+  --mp-accent: #6558e8;
+}
+
+:root[data-meetpulse-accent="blue"] {
+  --mp-accent: #3678df;
+}
+
+:root[data-meetpulse-accent="teal"] {
+  --mp-accent: #079b91;
+}
+
+:root[data-meetpulse-accent] .settings-save,
+:root[data-meetpulse-accent] .history-new-button,
+:root[data-meetpulse-accent] .new-dashboard-button,
+:root[data-meetpulse-accent] .play-button {
+  color: #fff !important;
+  background-color: var(--mp-accent) !important;
+  border-color: var(--mp-accent) !important;
+}

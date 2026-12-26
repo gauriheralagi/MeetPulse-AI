@@ -1,0 +1,25 @@
+.dashboard-layout {
+  min-height: 100vh;
+  background: #f8f8fc;
+}
+
+.dashboard-content {
+  width: calc(100% - 270px);
+  min-height: 100vh;
+  margin-left: 270px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  .dashboard-content {
+    width: calc(100% - 220px);
+    margin-left: 220px;
+  }
+}
+
+@media (max-width: 650px) {
+  .dashboard-content {
+    width: 100%;
+    margin-left: 0;
+  }
+}
