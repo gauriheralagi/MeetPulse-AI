@@ -1,0 +1,302 @@
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+
+  width: 270px;
+
+  background: #ffffff;
+  border-right: 1px solid #e8e8f0;
+
+  padding: 22px 18px;
+
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+
+  z-index: 1000;
+}
+
+/* Logo */
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 0 10px;
+  margin-bottom: 48px;
+}
+
+.sidebar-logo {
+  width: 48px;
+  height: 48px;
+
+  border-radius: 14px;
+
+  background: #6965df;
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 10px 24px rgba(105, 101, 223, 0.25);
+}
+
+.sidebar-brand-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  color: #242438;
+}
+
+.sidebar-brand-name small {
+  font-size: 13px;
+  font-weight: 600;
+
+  color: #6864db;
+}
+
+/* Groups */
+
+.sidebar-group {
+  margin-bottom: 30px;
+}
+
+.sidebar-heading {
+  margin-left: 12px;
+  margin-bottom: 11px;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+
+  color: #a0a0b2;
+}
+
+/* Menu */
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sidebar-link {
+  height: 46px;
+
+  padding: 0 13px;
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  border-radius: 11px;
+
+  text-decoration: none;
+
+  color: #77788a;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  transition: all 0.2s ease;
+}
+
+.sidebar-link svg {
+  color: #9697a8;
+  flex-shrink: 0;
+}
+
+.sidebar-link:hover {
+  background: #f7f6ff;
+  color: #625fdb;
+}
+
+.sidebar-link:hover svg {
+  color: #625fdb;
+}
+
+.sidebar-link-active {
+  background: #efedff;
+  color: #625fdb;
+
+  font-weight: 600;
+}
+
+.sidebar-link-active svg {
+  color: #625fdb;
+}
+
+/* Bottom */
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.storage-box {
+  margin: 0 8px 18px;
+  padding: 15px;
+
+  border-radius: 14px;
+
+  background: #f5f3ff;
+}
+
+.storage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 11px;
+  color: #85849a;
+}
+
+.storage-header strong {
+  color: #6662dc;
+  font-size: 12px;
+}
+
+.storage-track {
+  width: 100%;
+  height: 5px;
+
+  margin: 10px 0 8px;
+
+  border-radius: 20px;
+
+  background: #deddec;
+
+  overflow: hidden;
+}
+
+.storage-fill {
+  width: 32%;
+  height: 100%;
+
+  border-radius: 20px;
+
+  background: #6965df;
+}
+
+.storage-box p {
+  margin: 0;
+
+  font-size: 10px;
+  color: #9999aa;
+}
+
+/* User */
+
+.sidebar-user {
+  width: 100%;
+  padding: 14px 8px 4px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  border: none;
+  border-top: 1px solid #eeeeF3;
+  outline: none;
+
+  background: transparent;
+  color: #8b8c9b;
+
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sidebar-user:hover {
+  border-radius: 9px;
+  background: #f8f7ff;
+}
+
+.user-avatar {
+  width: 38px;
+  height: 38px;
+
+  border-radius: 11px;
+
+  background: #eeecff;
+  color: #6562d8;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.user-details strong {
+  font-size: 13px;
+  color: #29283a;
+}
+
+.user-details span {
+  margin-top: 2px;
+
+  font-size: 10px;
+  color: #9999aa;
+}
+
+.user-chevron {
+  font-size: 18px;
+  color: #77788a;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 220px;
+  }
+}
+
+@media (max-width: 650px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    min-height: auto;
+  }
+}
+/* Keep every Sidebar item the same size */
+.sidebar-link span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Make active Overview match the other active links */
+.sidebar-link-active {
+  background: #efedff;
+  color: #625fdb;
+  font-size: 14px;
+}
+
+/* Remove unwanted arrow/pseudo-elements from navigation links */
+.sidebar-link::before,
+.sidebar-link::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Keep the user dropdown arrow only */
+.user-chevron {
+  display: inline-block;
+  font-size: 18px;
+}
