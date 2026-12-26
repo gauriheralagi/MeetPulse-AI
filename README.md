@@ -149,11 +149,3 @@ Keep these files and values private.
 MeetPulse AI was developed as a mini project to simplify meeting documentation and help users review discussions, decisions, and follow-up tasks.
 
 ---
-
-## 👩‍💻 Author
-
-**Gauri Heralagi**
-
----
-
-⭐ If you find this project useful, consider giving it a star.
